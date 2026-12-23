@@ -1,0 +1,7 @@
+{
+  "artifactId" : "demo-service-008",
+  "status" : "NO_MOCKS_FOUND",
+  "message" : "No mock services found for microserviceId",
+  "endpointCount" : 0,
+  "generatedAt" : "2026-12-23T06:42:34.946108755Z"
+}
